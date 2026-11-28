@@ -21,19 +21,41 @@ Explore os serviços por categoria, consulte as informações de cada negócio e
 
 ## 🖼️ Capturas de tela
 
-As imagens abaixo mostram o catálogo, os detalhes de uma loja e o painel administrativo em telas móveis e desktop.
+### Página inicial
 
-| Home — celular | Home — desktop |
+| Celular | Desktop |
 | --- | --- |
-| ![Home em celular](docs/screenshots/home-mobile.png) | ![Home em desktop](docs/screenshots/home-desktop.png) |
+| ![Página inicial em celular](docs/screenshots/mobile-home.png) | ![Página inicial em desktop](docs/screenshots/desktop-home.png) |
 
-| Detalhes da loja — celular | Detalhes da loja — desktop |
+### Informações do serviço
+
+| Celular | Desktop |
 | --- | --- |
-| ![Detalhes da loja em celular](docs/screenshots/store-mobile.png) | ![Detalhes da loja em desktop](docs/screenshots/store-desktop.png) |
+| ![Informações do serviço em celular](docs/screenshots/mobile-informacoes-servico.png) | ![Informações do serviço em desktop](docs/screenshots/desktop-informacoes-servico.png) |
 
-### Painel administrativo
+### Login
 
-![Painel administrativo em desktop](docs/screenshots/admin-desktop.png)
+| Celular | Desktop |
+| --- | --- |
+| ![Login em celular](docs/screenshots/mobile-login.png) | ![Login em desktop](docs/screenshots/desktop-login.png) |
+
+### Cadastro
+
+| Celular | Desktop |
+| --- | --- |
+| ![Cadastro em celular](docs/screenshots/mobile-cadastro.png) | ![Cadastro em desktop](docs/screenshots/desktop-cadastro.png) |
+
+### Classificação do serviço
+
+| Celular | Desktop |
+| --- | --- |
+| ![Classificação do serviço em celular](docs/screenshots/mobile-classificacao.png) | ![Classificação do serviço em desktop](docs/screenshots/desktop-classificacao-servico.png) |
+
+### Avaliar serviço
+
+| Celular | Desktop |
+| --- | --- |
+| ![Avaliar serviço em celular](docs/screenshots/mobile-classificar.png) | ![Avaliar serviço em desktop](docs/screenshots/desktop-classificar.png) |
 
 ## 🧰 Tecnologias
 
